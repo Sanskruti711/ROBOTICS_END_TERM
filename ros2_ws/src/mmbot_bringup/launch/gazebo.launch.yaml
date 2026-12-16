@@ -49,20 +49,14 @@ launch:
   - node:
       pkg: controller_manager
       exec: spawner
-      name: joint_state_broadcaster_spawner
+      name: controllers_spawner
       output: screen
-      args: "joint_state_broadcaster --controller-manager /controller_manager --controller-manager-timeout 60 --switch-timeout 30"
+      args: "joint_state_broadcaster arm_controller gripper_controller --controller-manager /controller_manager --controller-manager-timeout 120 --switch-timeout 30"
 
   - node:
-      pkg: controller_manager
-      exec: spawner
-      name: arm_controller_spawner
+      pkg: robot_localization
+      exec: ekf_node
+      name: ekf_filter_node
       output: screen
-      args: "arm_controller --controller-manager /controller_manager --controller-manager-timeout 60 --switch-timeout 30"
-
-  - node:
-      pkg: controller_manager
-      exec: spawner
-      name: gripper_controller_spawner
-      output: screen
-      args: "gripper_controller --controller-manager /controller_manager --controller-manager-timeout 60 --switch-timeout 30"
+      param:
+        - from: "$(find-pkg-share mmbot_bringup)/config/ekf/ekf.yaml"

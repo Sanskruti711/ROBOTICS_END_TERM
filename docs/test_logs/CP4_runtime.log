@@ -1,0 +1,57 @@
+Ready in 34.6s
+=== NODES ===
+/arm_controller
+/controller_manager
+/ekf_filter_node
+/gripper_controller
+/gz_ros_control
+/joint_state_broadcaster
+/launch_ros_7627
+/robot_state_publisher
+/ros_gz_bridge
+/slam_toolbox
+/transform_listener_impl_5bd804f75860
+/transform_listener_impl_60d226bb8b20
+=== EKF_ODOM_SAMPLE ===
+=== SCRIPTED_MAPPING_RUN ===
+Scripted mapping trajectory complete
+=== TF_MAP_TO_ODOM ===
+[INFO] [1797426917.384429281] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+=== TF_ODOM_TO_BASE ===
+terminate called after throwing an instance of 'rclcpp::exceptions::RCLError'
+  what():  could not create service: rcl node's context is invalid, at ./src/rcl/node.c:404
+=== VIEW_FRAMES ===
+[INFO] [1797426938.972684907] [view_frames]: Listening to tf data for 5.0 seconds...
+[INFO] [1797426944.027083049] [view_frames]: Generating graph...
+[INFO] [1797426944.116391933] [view_frames]: Result:tf2_msgs.srv.FrameGraph_Response(frame_yaml="odom: \n  parent: 'map'\n  broadcaster: 'default_authority'\n  rate: 10.588\n  most_recent_transform: 25.800000\n  oldest_transform: 24.100000\n  buffer_length: 1.700\nbase_link: \n  parent: 'base_footprint'\n  broadcaster: 'default_authority'\n  rate: 10000.000\n  most_recent_transform: 0.000000\n  oldest_transform: 0.000000\n  buffer_length: 0.000\nbase_footprint: \n  parent: 'odom'\n  broadcaster: 'default_authority'\n  rate: 30.357\n  most_recent_transform: 25.680000\n  oldest_transform: 24.000000\n  buffer_length: 1.680\ncamera_link: \n  parent: 'mast_link'\n  broadcaster: 'default_authority'\n  rate: 10000.000\n  most_recent_transform: 0.000000\n  oldest_transform: 0.000000\n  buffer_length: 0.000\nmast_link: \n  parent: 'base_link'\n  broadcaster: 'default_authority'\n  rate: 10000.000\n  most_recent_transform: 0.000000\n  oldest_transform: 0.000000\n  buffer_length: 0.000\ncamera_optical_frame: \n  parent: 'camera_link'\n  broadcaster: 'default_authority'\n  rate: 10000.000\n  most_recent_transform: 0.000000\n  oldest_transform: 0.000000\n  buffer_length: 0.000\ngrasp_frame: \n  parent: 'gripper_base_link'\n  broadcaster: 'default_authority'\n  rate: 10000.000\n  most_recent_transform: 0.000000\n  oldest_transform: 0.000000\n  buffer_length: 0.000\ngripper_base_link: \n  parent: 'wrist_link'\n  broadcaster: 'default_authority'\n  rate: 10000.000\n  most_recent_transform: 0.000000\n  oldest_transform: 0.000000\n  buffer_length: 0.000\nwrist_link: \n  parent: 'forearm_link'\n  broadcaster: 'default_authority'\n  rate: 19.018\n  most_recent_transform: 25.679000\n  oldest_transform: 24.049000\n  buffer_length: 1.630\nimu_link: \n  parent: 'base_link'\n  broadcaster: 'default_authority'\n  rate: 10000.000\n  most_recent_transform: 0.000000\n  oldest_transform: 0.000000\n  buffer_length: 0.000\nlidar_link: \n  parent: 'base_link'\n  broadcaster: 'default_authority'\n  rate: 10000.000\n  most_recent_transform: 0.000000\n  oldest_transform: 0.000000\n  buffer_length: 0.000\narm_base_link: \n  parent: 'mast_link'\n  broadcaster: 'default_authority'\n  rate: 19.018\n  most_recent_transform: 25.679000\n  oldest_transform: 24.049000\n  buffer_length: 1.630\nforearm_link: \n  parent: 'upper_arm_link'\n  broadcaster: 'default_authority'\n  rate: 19.018\n  most_recent_transform: 25.679000\n  oldest_transform: 24.049000\n  buffer_length: 1.630\nupper_arm_link: \n  parent: 'arm_base_link'\n  broadcaster: 'default_authority'\n  rate: 19.018\n  most_recent_transform: 25.679000\n  oldest_transform: 24.049000\n  buffer_length: 1.630\nfront_left_wheel_link: \n  parent: 'base_link'\n  broadcaster: 'default_authority'\n  rate: 19.018\n  most_recent_transform: 25.679000\n  oldest_transform: 24.049000\n  buffer_length: 1.630\nfront_right_wheel_link: \n  parent: 'base_link'\n  broadcaster: 'default_authority'\n  rate: 19.018\n  most_recent_transform: 25.679000\n  oldest_transform: 24.049000\n  buffer_length: 1.630\nleft_finger_link: \n  parent: 'gripper_base_link'\n  broadcaster: 'default_authority'\n  rate: 19.018\n  most_recent_transform: 25.679000\n  oldest_transform: 24.049000\n  buffer_length: 1.630\nrear_left_wheel_link: \n  parent: 'base_link'\n  broadcaster: 'default_authority'\n  rate: 19.018\n  most_recent_transform: 25.679000\n  oldest_transform: 24.049000\n  buffer_length: 1.630\nrear_right_wheel_link: \n  parent: 'base_link'\n  broadcaster: 'default_authority'\n  rate: 19.018\n  most_recent_transform: 25.679000\n  oldest_transform: 24.049000\n  buffer_length: 1.630\nright_finger_link: \n  parent: 'gripper_base_link'\n  broadcaster: 'default_authority'\n  rate: 19.018\n  most_recent_transform: 25.679000\n  oldest_transform: 24.049000\n  buffer_length: 1.630\n")
+[INFO] [1797426944.363918475] [view_frames]: Exporting graph in /mnt/c/Users/khush/Desktop/ROBOTICS_END_TERM/docs/test_logs/CP4_frames.pdf file...
+=== SAVE_MAP ===
+[INFO] [1797426963.189626183] [map_saver]: 
+	map_saver lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1797426963.213773486] [map_saver]: Creating
+[INFO] [1797426963.223040014] [map_saver]: Configuring
+[INFO] [1797426963.329244731] [map_saver]: Saving map from 'map' topic to '/mnt/c/Users/khush/Desktop/ROBOTICS_END_TERM/ros2_ws/src/mmbot_bringup/maps/mmbot_room' file
+[WARN] [1797426963.331533382] [map_saver]: Free threshold unspecified. Setting it to default value: 0.250000
+[WARN] [1797426963.334892221] [map_saver]: Occupied threshold unspecified. Setting it to default value: 0.650000
+[WARN] [1797426963.428910695] [map_io]: Image format unspecified. Setting it to: pgm
+[INFO] [1797426963.431016391] [map_io]: Received a 158 X 138 map @ 0.05 m/pix
+[INFO] [1797426963.530879315] [map_io]: Writing map occupancy data to /mnt/c/Users/khush/Desktop/ROBOTICS_END_TERM/ros2_ws/src/mmbot_bringup/maps/mmbot_room.pgm
+[INFO] [1797426963.663289749] [map_io]: Writing map metadata to /mnt/c/Users/khush/Desktop/ROBOTICS_END_TERM/ros2_ws/src/mmbot_bringup/maps/mmbot_room.yaml
+[INFO] [1797426963.830503452] [map_io]: Map saved
+[INFO] [1797426963.846457199] [map_saver]: Map saved successfully
+[INFO] [1797426963.908644620] [map_saver]: Destroying
+total 24
+drwxrwxrwx 1 khushi khushi   512 Dec 16 13:15 .
+drwxrwxrwx 1 khushi khushi   512 Dec 16 13:06 ..
+-rwxrwxrwx 1 khushi khushi     0 Dec 16 13:06 .gitkeep
+-rwxrwxrwx 1 khushi khushi 21819 Dec 16 13:15 mmbot_room.pgm
+-rwxrwxrwx 1 khushi khushi   132 Dec 16 13:15 mmbot_room.yaml
+image: mmbot_room.pgm
+mode: trinary
+resolution: 0.050
+origin: [-3.944, -3.441, 0]
+negate: 0
+occupied_thresh: 0.65
+free_thresh: 0.196

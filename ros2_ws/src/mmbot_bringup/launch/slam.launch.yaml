@@ -1,0 +1,21 @@
+%YAML 1.2
+---
+launch:
+  - arg:
+      name: gz_args
+      default: "-r $(find-pkg-share mmbot_bringup)/worlds/mmbot_room.sdf"
+      description: "Arguments passed to gz sim"
+
+  - include:
+      file: "$(find-pkg-share mmbot_bringup)/launch/gazebo.launch.yaml"
+      arg:
+        - name: gz_args
+          value: "$(var gz_args)"
+
+  - include:
+      file: "$(find-pkg-share slam_toolbox)/launch/online_async_launch.py"
+      arg:
+        - name: use_sim_time
+          value: "true"
+        - name: slam_params_file
+          value: "$(find-pkg-share mmbot_bringup)/config/slam/mapper_params_online_async.yaml"

@@ -61,3 +61,21 @@ def test_bridge_and_launch_yaml():
     with open(launch_path, 'r', encoding='utf-8') as f:
         launch_data = yaml.safe_load(f)
     assert 'launch' in launch_data
+
+    ekf_path = os.path.join(pkg_share, 'config', 'ekf', 'ekf.yaml')
+    with open(ekf_path, 'r', encoding='utf-8') as f:
+        ekf_cfg = yaml.safe_load(f)['ekf_filter_node']['ros__parameters']
+    assert ekf_cfg['odom_frame'] == 'odom'
+    assert ekf_cfg['base_link_frame'] == 'base_footprint'
+    assert ekf_cfg['publish_tf'] is True
+
+    slam_path = os.path.join(pkg_share, 'config', 'slam', 'mapper_params_online_async.yaml')
+    with open(slam_path, 'r', encoding='utf-8') as f:
+        slam_cfg = yaml.safe_load(f)['slam_toolbox']['ros__parameters']
+    assert slam_cfg['odom_frame'] == 'odom'
+    assert slam_cfg['map_frame'] == 'map'
+    assert slam_cfg['base_frame'] == 'base_footprint'
+
+    slam_launch_path = os.path.join(pkg_share, 'launch', 'slam.launch.yaml')
+    with open(slam_launch_path, 'r', encoding='utf-8') as f:
+        assert 'launch' in yaml.safe_load(f)
