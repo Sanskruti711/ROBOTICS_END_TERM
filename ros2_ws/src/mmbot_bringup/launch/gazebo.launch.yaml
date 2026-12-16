@@ -18,7 +18,7 @@ launch:
       param:
         - name: robot_description
           type: str
-          value: "$(command 'xacro $(find-pkg-share mmbot_description)/description/mmbot.urdf.xacro')"
+          value: "$(command 'xacro $(find-pkg-share mmbot_description)/description/mmbot.urdf.xacro use_sim:=true controllers_yaml:=$(find-pkg-share mmbot_bringup)/config/controllers/controllers.yaml')"
         - name: use_sim_time
           value: "true"
 
@@ -45,3 +45,24 @@ launch:
           value: "$(find-pkg-share mmbot_bringup)/config/bridge/ros_gz_bridge.yaml"
         - name: use_sim_time
           value: "true"
+
+  - node:
+      pkg: controller_manager
+      exec: spawner
+      name: joint_state_broadcaster_spawner
+      output: screen
+      args: "joint_state_broadcaster --controller-manager /controller_manager --controller-manager-timeout 60 --switch-timeout 30"
+
+  - node:
+      pkg: controller_manager
+      exec: spawner
+      name: arm_controller_spawner
+      output: screen
+      args: "arm_controller --controller-manager /controller_manager --controller-manager-timeout 60 --switch-timeout 30"
+
+  - node:
+      pkg: controller_manager
+      exec: spawner
+      name: gripper_controller_spawner
+      output: screen
+      args: "gripper_controller --controller-manager /controller_manager --controller-manager-timeout 60 --switch-timeout 30"

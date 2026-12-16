@@ -40,7 +40,23 @@ def test_bridge_and_launch_yaml():
         '/camera/image_raw',
         '/camera/depth/image_raw',
         '/camera/camera_info',
+        '/cmd_vel',
+        '/odom',
     }.issubset(ros_topics)
+
+    controllers_path = os.path.join(pkg_share, 'config', 'controllers', 'controllers.yaml')
+    with open(controllers_path, 'r', encoding='utf-8') as f:
+        ctrl = yaml.safe_load(f)
+    assert ctrl['arm_controller']['ros__parameters']['joints'] == [
+        'arm_base_joint',
+        'shoulder_joint',
+        'elbow_joint',
+        'wrist_joint',
+    ]
+    assert ctrl['gripper_controller']['ros__parameters']['joints'] == [
+        'left_finger_joint',
+        'right_finger_joint',
+    ]
 
     with open(launch_path, 'r', encoding='utf-8') as f:
         launch_data = yaml.safe_load(f)

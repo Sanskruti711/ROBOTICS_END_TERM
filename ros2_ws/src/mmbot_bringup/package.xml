@@ -11,6 +11,12 @@
   <depend>robot_state_publisher</depend>
   <depend>ros_gz_sim</depend>
   <depend>ros_gz_bridge</depend>
+  <depend>controller_manager</depend>
+  <depend>joint_state_broadcaster</depend>
+  <depend>joint_trajectory_controller</depend>
+  <depend>gz_ros2_control</depend>
+  <depend>ros2_control</depend>
+  <depend>ros2_controllers</depend>
   <depend>xacro</depend>
   <depend>launch</depend>
   <depend>launch_yaml</depend>

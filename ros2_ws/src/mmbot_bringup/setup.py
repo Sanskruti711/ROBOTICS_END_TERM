@@ -19,6 +19,8 @@ setup(
          glob('worlds/*.sdf')),
         (os.path.join('share', package_name, 'config', 'bridge'),
          glob('config/bridge/*.yaml')),
+        (os.path.join('share', package_name, 'config', 'controllers'),
+         glob('config/controllers/*.yaml')),
     ],
     install_requires=['setuptools'],
     zip_safe=True,

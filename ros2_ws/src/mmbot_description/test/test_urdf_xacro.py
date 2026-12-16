@@ -70,6 +70,18 @@ def test_xacro_and_check_urdf():
         )
         assert 'Successfully Parsed XML' in result.stdout
 
+    sim_xml = subprocess.check_output(
+        [
+            'xacro',
+            xacro_path,
+            'use_sim:=true',
+            'controllers_yaml:=/tmp/controllers.yaml',
+        ],
+        text=True,
+    )
+    sim_root = ET.fromstring(sim_xml)
+    assert sim_root.find('ros2_control') is not None
+
 
 def test_arm_reach_check():
     """Prove the 4-DOF arm reaches a target table object in front of base."""

@@ -1,0 +1,153 @@
+=== CONTROLLERS ===
+gripper_controller      joint_trajectory_controller/JointTrajectoryController  active
+arm_controller          joint_trajectory_controller/JointTrajectoryController  active
+joint_state_broadcaster joint_state_broadcaster/JointStateBroadcaster          active
+=== DIFF_DRIVE_ODOM_TEST ===
+initial_odom=(0.000, 0.000)
+final_odom=(0.243, 0.000), displacement=0.243 m
+=== ARM_TRAJECTORY_TEST ===
+Waiting for an action server to become available...
+Sending goal:
+     trajectory:
+  header:
+    stamp:
+      sec: 0
+      nanosec: 0
+    frame_id: ''
+  joint_names:
+  - arm_base_joint
+  - shoulder_joint
+  - elbow_joint
+  - wrist_joint
+  points:
+  - positions:
+    - 0.3
+    - 0.8
+    - 1.1
+    - -0.5
+    velocities: []
+    accelerations: []
+    effort: []
+    time_from_start:
+      sec: 2
+      nanosec: 0
+multi_dof_trajectory:
+  header:
+    stamp:
+      sec: 0
+      nanosec: 0
+    frame_id: ''
+  joint_names: []
+  points: []
+path_tolerance: []
+component_path_tolerance: []
+goal_tolerance: []
+component_goal_tolerance: []
+goal_time_tolerance:
+  sec: 0
+  nanosec: 0
+
+Goal accepted with ID: e529cd7d35624d84b0314b8392cf9498
+
+Result:
+    error_code: 0
+error_string: Goal successfully reached!
+
+Goal finished with status: SUCCEEDED
+=== GRIPPER_OPEN_TEST ===
+Waiting for an action server to become available...
+Sending goal:
+     trajectory:
+  header:
+    stamp:
+      sec: 0
+      nanosec: 0
+    frame_id: ''
+  joint_names:
+  - left_finger_joint
+  - right_finger_joint
+  points:
+  - positions:
+    - 0.04
+    - 0.04
+    velocities: []
+    accelerations: []
+    effort: []
+    time_from_start:
+      sec: 1
+      nanosec: 0
+multi_dof_trajectory:
+  header:
+    stamp:
+      sec: 0
+      nanosec: 0
+    frame_id: ''
+  joint_names: []
+  points: []
+path_tolerance: []
+component_path_tolerance: []
+goal_tolerance: []
+component_goal_tolerance: []
+goal_time_tolerance:
+  sec: 0
+  nanosec: 0
+
+Goal accepted with ID: 5f4eec6e351c4ebfac7a813f1c90ccd8
+
+Result:
+    error_code: 0
+error_string: Goal successfully reached!
+
+Goal finished with status: SUCCEEDED
+=== GRIPPER_CLOSE_TEST ===
+Waiting for an action server to become available...
+Sending goal:
+     trajectory:
+  header:
+    stamp:
+      sec: 0
+      nanosec: 0
+    frame_id: ''
+  joint_names:
+  - left_finger_joint
+  - right_finger_joint
+  points:
+  - positions:
+    - 0.005
+    - 0.005
+    velocities: []
+    accelerations: []
+    effort: []
+    time_from_start:
+      sec: 1
+      nanosec: 0
+multi_dof_trajectory:
+  header:
+    stamp:
+      sec: 0
+      nanosec: 0
+    frame_id: ''
+  joint_names: []
+  points: []
+path_tolerance: []
+component_path_tolerance: []
+goal_tolerance: []
+component_goal_tolerance: []
+goal_time_tolerance:
+  sec: 0
+  nanosec: 0
+
+Goal accepted with ID: 219aa29f76904068b8d9520abde2b216
+
+Result:
+    error_code: 0
+error_string: Goal successfully reached!
+
+Goal finished with status: SUCCEEDED
+=== JOINT_STATES_CHECK ===
+arm_base_joint=0.3000
+shoulder_joint=0.8000
+elbow_joint=1.1000
+wrist_joint=-0.5000
+left_finger_joint=0.0050
+right_finger_joint=0.0050
