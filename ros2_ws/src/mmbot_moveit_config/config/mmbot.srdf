@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<robot name="mmbot">
+  <!--Groups-->
+  <group name="arm">
+    <chain base_link="mast_link" tip_link="grasp_frame"/>
+  </group>
+
+  <group name="gripper">
+    <joint name="left_finger_joint"/>
+    <joint name="right_finger_joint"/>
+  </group>
+
+  <!--Named Group States-->
+  <group_state name="home" group="arm">
+    <joint name="arm_base_joint" value="0.0"/>
+    <joint name="shoulder_joint" value="0.0"/>
+    <joint name="elbow_joint" value="0.0"/>
+    <joint name="wrist_joint" value="0.0"/>
+  </group_state>
+
+  <group_state name="pre_grasp" group="arm">
+    <joint name="arm_base_joint" value="0.0"/>
+    <joint name="shoulder_joint" value="0.65"/>
+    <joint name="elbow_joint" value="1.55"/>
+    <joint name="wrist_joint" value="-0.63"/>
+  </group_state>
+
+  <group_state name="grasp" group="arm">
+    <joint name="arm_base_joint" value="0.0"/>
+    <joint name="shoulder_joint" value="1.011"/>
+    <joint name="elbow_joint" value="1.743"/>
+    <joint name="wrist_joint" value="-1.183"/>
+  </group_state>
+
+  <group_state name="lift" group="arm">
+    <joint name="arm_base_joint" value="0.0"/>
+    <joint name="shoulder_joint" value="0.55"/>
+    <joint name="elbow_joint" value="1.25"/>
+    <joint name="wrist_joint" value="-0.23"/>
+  </group_state>
+
+  <group_state name="open" group="gripper">
+    <joint name="left_finger_joint" value="0.04"/>
+    <joint name="right_finger_joint" value="0.04"/>
+  </group_state>
+
+  <group_state name="closed" group="gripper">
+    <joint name="left_finger_joint" value="0.015"/>
+    <joint name="right_finger_joint" value="0.015"/>
+  </group_state>
+
+  <!--End Effector-->
+  <end_effector name="gripper" parent_link="wrist_link" group="gripper" parent_group="arm"/>
+
+  <!--Virtual Joint-->
+  <virtual_joint name="virtual_joint" type="fixed" parent_frame="odom" child_link="base_footprint"/>
+
+  <!--Disable Adjacent and Non-Colliding Pairs-->
+  <disable_collisions link1="base_footprint" link2="base_link" reason="Adjacent"/>
+  <disable_collisions link1="base_link" link2="front_left_wheel_link" reason="Adjacent"/>
+  <disable_collisions link1="base_link" link2="front_right_wheel_link" reason="Adjacent"/>
+  <disable_collisions link1="base_link" link2="rear_left_wheel_link" reason="Adjacent"/>
+  <disable_collisions link1="base_link" link2="rear_right_wheel_link" reason="Adjacent"/>
+  <disable_collisions link1="base_link" link2="mast_link" reason="Adjacent"/>
+  <disable_collisions link1="base_link" link2="lidar_link" reason="Adjacent"/>
+  <disable_collisions link1="base_link" link2="imu_link" reason="Adjacent"/>
+  <disable_collisions link1="mast_link" link2="arm_base_link" reason="Adjacent"/>
+  <disable_collisions link1="mast_link" link2="camera_link" reason="Adjacent"/>
+  <disable_collisions link1="mast_link" link2="lidar_link" reason="Never"/>
+  <disable_collisions link1="mast_link" link2="imu_link" reason="Never"/>
+  <disable_collisions link1="mast_link" link2="upper_arm_link" reason="Never"/>
+  <disable_collisions link1="arm_base_link" link2="upper_arm_link" reason="Adjacent"/>
+  <disable_collisions link1="arm_base_link" link2="camera_link" reason="Never"/>
+  <disable_collisions link1="upper_arm_link" link2="forearm_link" reason="Adjacent"/>
+  <disable_collisions link1="upper_arm_link" link2="camera_link" reason="Never"/>
+  <disable_collisions link1="forearm_link" link2="wrist_link" reason="Adjacent"/>
+  <disable_collisions link1="wrist_link" link2="gripper_base_link" reason="Adjacent"/>
+  <disable_collisions link1="wrist_link" link2="left_finger_link" reason="Never"/>
+  <disable_collisions link1="wrist_link" link2="right_finger_link" reason="Never"/>
+  <disable_collisions link1="gripper_base_link" link2="left_finger_link" reason="Adjacent"/>
+  <disable_collisions link1="gripper_base_link" link2="right_finger_link" reason="Adjacent"/>
+  <disable_collisions link1="gripper_base_link" link2="grasp_frame" reason="Adjacent"/>
+  <disable_collisions link1="left_finger_link" link2="right_finger_link" reason="Never"/>
+  <disable_collisions link1="camera_link" link2="camera_optical_frame" reason="Adjacent"/>
+</robot>

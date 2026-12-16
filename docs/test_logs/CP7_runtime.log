@@ -1,0 +1,23 @@
+move_group and controllers ready in 22.9s
+Pre_Grasp: error_code=1
+  arm_base_joint: target=0.000, actual=0.003, err=0.0034
+  shoulder_joint: target=0.650, actual=0.634, err=0.0157
+  elbow_joint: target=1.550, actual=1.530, err=0.0203
+  wrist_joint: target=-0.630, actual=-0.628, err=0.0016
+Grasp: error_code=1
+  arm_base_joint: target=0.000, actual=0.017, err=0.0166
+  shoulder_joint: target=1.011, actual=1.009, err=0.0023
+  elbow_joint: target=1.743, actual=1.755, err=0.0121
+  wrist_joint: target=-1.183, actual=-1.166, err=0.0170
+Gripper_Open: error_code=1
+  left_finger_joint: target=0.040, actual=0.022, err=0.0176
+  right_finger_joint: target=0.040, actual=0.022, err=0.0181
+Gripper_Close: error_code=1
+  left_finger_joint: target=0.015, actual=0.006, err=0.0091
+  right_finger_joint: target=0.015, actual=0.021, err=0.0058
+Home: error_code=1
+  arm_base_joint: target=0.000, actual=0.006, err=0.0062
+  shoulder_joint: target=0.000, actual=0.022, err=0.0218
+  elbow_joint: target=0.000, actual=0.026, err=0.0258
+  wrist_joint: target=0.000, actual=-0.000, err=0.0005
+CP7_MOVEIT_PLAN_AND_EXECUTE_PASSED

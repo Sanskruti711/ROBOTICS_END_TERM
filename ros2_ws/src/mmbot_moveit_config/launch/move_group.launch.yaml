@@ -1,0 +1,39 @@
+%YAML 1.2
+---
+launch:
+  - set_parameter:
+      name: use_sim_time
+      value: "true"
+
+  - node:
+      pkg: moveit_ros_move_group
+      exec: move_group
+      name: move_group
+      output: screen
+      param:
+        - name: use_sim_time
+          value: true
+        - name: robot_description
+          type: str
+          value: "$(command 'xacro $(find-pkg-share mmbot_description)/description/mmbot.urdf.xacro')"
+        - name: robot_description_semantic
+          type: str
+          value: "$(command 'cat $(find-pkg-share mmbot_moveit_config)/config/mmbot.srdf')"
+        - from: "$(find-pkg-share mmbot_moveit_config)/config/kinematics.yaml"
+        - from: "$(find-pkg-share mmbot_moveit_config)/config/joint_limits.yaml"
+        - from: "$(find-pkg-share mmbot_moveit_config)/config/ompl_planning.yaml"
+        - from: "$(find-pkg-share mmbot_moveit_config)/config/moveit_controllers.yaml"
+        - name: publish_robot_description_semantic
+          value: true
+        - name: allow_trajectory_execution
+          value: true
+        - name: publish_planning_scene
+          value: true
+        - name: publish_geometry_updates
+          value: true
+        - name: publish_state_updates
+          value: true
+        - name: publish_transforms_updates
+          value: true
+        - name: monitor_dynamics
+          value: false

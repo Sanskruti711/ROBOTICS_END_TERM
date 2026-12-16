@@ -1,0 +1,34 @@
+move_group:
+  ros__parameters:
+    robot_description_planning:
+      joint_limits:
+        arm_base_joint:
+          has_velocity_limits: true
+          max_velocity: 2.0
+          has_acceleration_limits: true
+          max_acceleration: 4.0
+        shoulder_joint:
+          has_velocity_limits: true
+          max_velocity: 2.0
+          has_acceleration_limits: true
+          max_acceleration: 4.0
+        elbow_joint:
+          has_velocity_limits: true
+          max_velocity: 2.0
+          has_acceleration_limits: true
+          max_acceleration: 4.0
+        wrist_joint:
+          has_velocity_limits: true
+          max_velocity: 2.5
+          has_acceleration_limits: true
+          max_acceleration: 5.0
+        left_finger_joint:
+          has_velocity_limits: true
+          max_velocity: 0.5
+          has_acceleration_limits: true
+          max_acceleration: 2.0
+        right_finger_joint:
+          has_velocity_limits: true
+          max_velocity: 0.5
+          has_acceleration_limits: true
+          max_acceleration: 2.0
