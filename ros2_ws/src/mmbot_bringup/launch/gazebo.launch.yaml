@@ -51,7 +51,7 @@ launch:
       exec: spawner
       name: controllers_spawner
       output: screen
-      args: "joint_state_broadcaster arm_controller gripper_controller --controller-manager /controller_manager --controller-manager-timeout 120 --switch-timeout 30"
+      args: "joint_state_broadcaster arm_controller gripper_controller --controller-manager /controller_manager --controller-manager-timeout 120 --switch-timeout 30 --service-call-timeout 30"
 
   - node:
       pkg: robot_localization

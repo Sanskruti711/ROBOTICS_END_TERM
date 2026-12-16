@@ -25,6 +25,8 @@ setup(
          glob('config/ekf/*.yaml')),
         (os.path.join('share', package_name, 'config', 'slam'),
          glob('config/slam/*.yaml')),
+        (os.path.join('share', package_name, 'config', 'nav2'),
+         glob('config/nav2/*.yaml')),
         (os.path.join('share', package_name, 'maps'),
          glob('maps/*')),
     ],

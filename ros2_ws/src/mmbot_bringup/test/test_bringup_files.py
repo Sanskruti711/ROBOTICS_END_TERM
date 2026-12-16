@@ -79,3 +79,16 @@ def test_bridge_and_launch_yaml():
     slam_launch_path = os.path.join(pkg_share, 'launch', 'slam.launch.yaml')
     with open(slam_launch_path, 'r', encoding='utf-8') as f:
         assert 'launch' in yaml.safe_load(f)
+
+    nav2_params_path = os.path.join(pkg_share, 'config', 'nav2', 'nav2_params.yaml')
+    with open(nav2_params_path, 'r', encoding='utf-8') as f:
+        nav2_cfg = yaml.safe_load(f)
+    assert nav2_cfg['amcl']['ros__parameters']['base_frame_id'] == 'base_footprint'
+    assert nav2_cfg['bt_navigator']['ros__parameters']['robot_base_frame'] == 'base_footprint'
+
+    nav2_launch_path = os.path.join(pkg_share, 'launch', 'nav2.launch.yaml')
+    with open(nav2_launch_path, 'r', encoding='utf-8') as f:
+        assert 'launch' in yaml.safe_load(f)
+
+    assert os.path.isfile(os.path.join(pkg_share, 'maps', 'mmbot_room.yaml'))
+    assert os.path.isfile(os.path.join(pkg_share, 'maps', 'mmbot_room.pgm'))

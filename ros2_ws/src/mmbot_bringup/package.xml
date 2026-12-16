@@ -19,6 +19,7 @@
   <depend>ros2_controllers</depend>
   <depend>robot_localization</depend>
   <depend>slam_toolbox</depend>
+  <depend>nav2_bringup</depend>
   <depend>nav2_map_server</depend>
   <depend>xacro</depend>
   <depend>launch</depend>

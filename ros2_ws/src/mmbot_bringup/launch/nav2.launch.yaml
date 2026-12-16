@@ -1,0 +1,144 @@
+%YAML 1.2
+---
+launch:
+  - arg:
+      name: gz_args
+      default: "-r $(find-pkg-share mmbot_bringup)/worlds/mmbot_room.sdf"
+      description: "Arguments passed to gz sim"
+
+  - set_parameter:
+      name: use_sim_time
+      value: "true"
+
+  - include:
+      file: "$(find-pkg-share mmbot_bringup)/launch/gazebo.launch.yaml"
+      arg:
+        - name: gz_args
+          value: "$(var gz_args)"
+
+  - node:
+      pkg: nav2_map_server
+      exec: map_server
+      name: map_server
+      output: screen
+      param:
+        - from: "$(find-pkg-share mmbot_bringup)/config/nav2/nav2_params.yaml"
+        - name: yaml_filename
+          value: "$(find-pkg-share mmbot_bringup)/maps/mmbot_room.yaml"
+        - name: use_sim_time
+          value: true
+
+  - node:
+      pkg: nav2_amcl
+      exec: amcl
+      name: amcl
+      output: screen
+      param:
+        - from: "$(find-pkg-share mmbot_bringup)/config/nav2/nav2_params.yaml"
+        - name: use_sim_time
+          value: true
+
+  - node:
+      pkg: nav2_lifecycle_manager
+      exec: lifecycle_manager
+      name: lifecycle_manager_localization
+      output: screen
+      param:
+        - name: use_sim_time
+          value: true
+        - name: autostart
+          value: true
+        - name: bond_timeout
+          value: 20.0
+        - name: node_names
+          value: ["map_server", "amcl"]
+
+  - node:
+      pkg: nav2_controller
+      exec: controller_server
+      name: controller_server
+      output: screen
+      param:
+        - from: "$(find-pkg-share mmbot_bringup)/config/nav2/nav2_params.yaml"
+        - name: use_sim_time
+          value: true
+      remap:
+        - from: cmd_vel
+          to: cmd_vel_nav
+
+  - node:
+      pkg: nav2_planner
+      exec: planner_server
+      name: planner_server
+      output: screen
+      param:
+        - from: "$(find-pkg-share mmbot_bringup)/config/nav2/nav2_params.yaml"
+        - name: use_sim_time
+          value: true
+
+  - node:
+      pkg: nav2_behaviors
+      exec: behavior_server
+      name: behavior_server
+      output: screen
+      param:
+        - from: "$(find-pkg-share mmbot_bringup)/config/nav2/nav2_params.yaml"
+        - name: use_sim_time
+          value: true
+      remap:
+        - from: cmd_vel
+          to: cmd_vel_nav
+
+  - node:
+      pkg: nav2_bt_navigator
+      exec: bt_navigator
+      name: bt_navigator
+      output: screen
+      param:
+        - from: "$(find-pkg-share mmbot_bringup)/config/nav2/nav2_params.yaml"
+        - name: use_sim_time
+          value: true
+
+  - node:
+      pkg: nav2_velocity_smoother
+      exec: velocity_smoother
+      name: velocity_smoother
+      output: screen
+      param:
+        - from: "$(find-pkg-share mmbot_bringup)/config/nav2/nav2_params.yaml"
+        - name: use_sim_time
+          value: true
+      remap:
+        - from: cmd_vel
+          to: cmd_vel_nav
+
+  - node:
+      pkg: nav2_collision_monitor
+      exec: collision_monitor
+      name: collision_monitor
+      output: screen
+      param:
+        - from: "$(find-pkg-share mmbot_bringup)/config/nav2/nav2_params.yaml"
+        - name: use_sim_time
+          value: true
+
+  - node:
+      pkg: nav2_lifecycle_manager
+      exec: lifecycle_manager
+      name: lifecycle_manager_navigation
+      output: screen
+      param:
+        - name: use_sim_time
+          value: true
+        - name: autostart
+          value: true
+        - name: bond_timeout
+          value: 20.0
+        - name: node_names
+          value:
+            - controller_server
+            - planner_server
+            - behavior_server
+            - bt_navigator
+            - velocity_smoother
+            - collision_monitor

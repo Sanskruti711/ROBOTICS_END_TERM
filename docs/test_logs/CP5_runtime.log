@@ -1,0 +1,4 @@
+Nav2 active and ready in 22.8s
+Sending Goal_1_Pickup_Front: (1.45, 0.00, yaw=0.00)
+Goal_1_Pickup_Front status=4, final_pose=(1.303, -0.007), err=0.147m
+SINGLE_GOAL_NAV2_VERIFICATION_SUCCEEDED

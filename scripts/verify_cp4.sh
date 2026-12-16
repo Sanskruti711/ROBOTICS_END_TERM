@@ -123,7 +123,7 @@ rclpy.shutdown()
   echo "=== VIEW_FRAMES ==="
   ros2 run tf2_tools view_frames -o "${REPO_ROOT}/docs/test_logs/CP4_frames"
   echo "=== SAVE_MAP ==="
-  ros2 run nav2_map_server map_saver_cli -f "${MAP_PREFIX}" --ros-args -p use_sim_time:=true
+  ros2 run nav2_map_server map_saver_cli -f "${MAP_PREFIX}" --ros-args -p use_sim_time:=true -p save_map_timeout:=10.0
   ls -la "${REPO_ROOT}/ros2_ws/src/mmbot_bringup/maps"
   cat "${MAP_PREFIX}.yaml"
 } >> "${LOG_RUNTIME}" 2>&1

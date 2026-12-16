@@ -467,10 +467,10 @@
       <lidar>
         <scan>
           <horizontal>
-            <samples>360</samples>
+            <samples>320</samples>
             <resolution>1</resolution>
-            <min_angle>-3.14159</min_angle>
-            <max_angle>3.14159</max_angle>
+            <min_angle>-2.80</min_angle>
+            <max_angle>2.80</max_angle>
           </horizontal>
         </scan>
         <range>
@@ -494,7 +494,7 @@
   <gazebo reference="camera_link">
     <sensor name="rgbd_camera" type="rgbd_camera">
       <always_on>true</always_on>
-      <update_rate>15</update_rate>
+      <update_rate>10</update_rate>
       <topic>camera</topic>
       <gz_frame_id>camera_optical_frame</gz_frame_id>
       <camera>
