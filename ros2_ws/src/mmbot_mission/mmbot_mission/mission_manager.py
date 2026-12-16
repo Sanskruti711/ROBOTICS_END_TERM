@@ -175,6 +175,9 @@ class MissionManager(Node):
                 and self.tf_buffer.can_transform('map', 'base_footprint', rclpy.time.Time())
             )
             if ready:
+                t_wait = time.monotonic()
+                while time.monotonic() - t_wait < 4.0:
+                    rclpy.spin_once(self, timeout_sec=0.1)
                 tf = self.tf_buffer.lookup_transform('map', 'base_footprint', rclpy.time.Time())
                 tr = tf.transform.translation
                 q = tf.transform.rotation
@@ -206,13 +209,13 @@ class MissionManager(Node):
 
     def _do_approach(self):
         t0 = time.monotonic()
-        while time.monotonic() - t0 < 25.0:
+        while time.monotonic() - t0 < 120.0:
             rclpy.spin_once(self, timeout_sec=0.05)
             if self.latest_detected is None:
                 continue
             dx = self.latest_detected.pose.position.x
             dy = self.latest_detected.pose.position.y
-            if abs(dx - self.approach_x) <= 0.04 and abs(dy) <= 0.05:
+            if abs(dx - self.approach_x) <= 0.07 and abs(dy) <= 0.08:
                 self.cmd_pub.publish(Twist())
                 return True
             tw = Twist()
