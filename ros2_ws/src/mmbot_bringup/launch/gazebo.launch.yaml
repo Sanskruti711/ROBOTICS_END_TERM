@@ -1,0 +1,47 @@
+%YAML 1.2
+---
+launch:
+  - arg:
+      name: gz_args
+      default: "-r $(find-pkg-share mmbot_bringup)/worlds/mmbot_room.sdf"
+      description: "Arguments passed to gz sim"
+
+  - set_parameter:
+      name: use_sim_time
+      value: "true"
+
+  - node:
+      pkg: robot_state_publisher
+      exec: robot_state_publisher
+      name: robot_state_publisher
+      output: screen
+      param:
+        - name: robot_description
+          type: str
+          value: "$(command 'xacro $(find-pkg-share mmbot_description)/description/mmbot.urdf.xacro')"
+        - name: use_sim_time
+          value: "true"
+
+  - include:
+      file: "$(find-pkg-share ros_gz_sim)/launch/gz_sim.launch.py"
+      arg:
+        - name: gz_args
+          value: "$(var gz_args)"
+
+  - node:
+      pkg: ros_gz_sim
+      exec: create
+      name: spawn_mmbot
+      output: screen
+      args: "-name mmbot -topic robot_description -x 0.0 -y 0.0 -z 0.05"
+
+  - node:
+      pkg: ros_gz_bridge
+      exec: parameter_bridge
+      name: ros_gz_bridge
+      output: screen
+      param:
+        - name: config_file
+          value: "$(find-pkg-share mmbot_bringup)/config/bridge/ros_gz_bridge.yaml"
+        - name: use_sim_time
+          value: "true"

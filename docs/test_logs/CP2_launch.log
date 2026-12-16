@@ -1,0 +1,27 @@
+[INFO] [launch]: All log files can be found below /home/khushi/.ros/log/2026-12-16-12-45-55-044423-DESKTOP-OJG2N23-5347
+[INFO] [launch]: Default logging verbosity is set to INFO
+[INFO] [robot_state_publisher-1]: process started with pid [5376]
+[INFO] [gazebo-2]: process started with pid [5377]
+[INFO] [create-3]: process started with pid [5378]
+[INFO] [parameter_bridge-4]: process started with pid [5379]
+[create-3] [INFO] [1797425167.037049578] [spawn_mmbot]: Requesting list of world names.
+[robot_state_publisher-1] [INFO] [1797425167.162022307] [robot_state_publisher]: Robot initialized
+[parameter_bridge-4] [INFO] [1797425168.180192623] [ros_gz_bridge]: Creating GZ->ROS Bridge: [/clock (gz.msgs.Clock) -> /clock (rosgraph_msgs/msg/Clock)] (Lazy 0)
+[parameter_bridge-4] [INFO] [1797425168.189730747] [ros_gz_bridge]: Creating GZ->ROS Bridge: [/scan (gz.msgs.LaserScan) -> /scan (sensor_msgs/msg/LaserScan)] (Lazy 0)
+[parameter_bridge-4] [INFO] [1797425168.201813729] [ros_gz_bridge]: Creating GZ->ROS Bridge: [/imu/data (gz.msgs.IMU) -> /imu/data (sensor_msgs/msg/Imu)] (Lazy 0)
+[parameter_bridge-4] [INFO] [1797425168.205080255] [ros_gz_bridge]: Creating GZ->ROS Bridge: [/camera/image (gz.msgs.Image) -> /camera/image_raw (sensor_msgs/msg/Image)] (Lazy 0)
+[parameter_bridge-4] [INFO] [1797425168.207010830] [ros_gz_bridge]: Creating GZ->ROS Bridge: [/camera/depth_image (gz.msgs.Image) -> /camera/depth/image_raw (sensor_msgs/msg/Image)] (Lazy 0)
+[parameter_bridge-4] [INFO] [1797425168.208610763] [ros_gz_bridge]: Creating GZ->ROS Bridge: [/camera/camera_info (gz.msgs.CameraInfo) -> /camera/camera_info (sensor_msgs/msg/CameraInfo)] (Lazy 0)
+[create-3] [INFO] [1797425170.391927796] [spawn_mmbot]: Waiting messages on topic [robot_description].
+[create-3] [INFO] [1797425170.581081223] [spawn_mmbot]: Entity creation successful.
+[INFO] [create-3]: process has finished cleanly [pid 5378]
+[gazebo-2] [1;33mWarning [Utils.cc:132][0m [/sdf/model[@name="mmbot"]/link[@name="base_footprint"]/sensor[@name="imu_sensor"]/gz_frame_id:<urdf-string>:L0]: XML Element[gz_frame_id], child of element[sensor], not defined in SDF. Copying[gz_frame_id] as children of [sensor].
+[gazebo-2] [1;33mWarning [Utils.cc:132][0m [/sdf/model[@name="mmbot"]/link[@name="base_footprint"]/sensor[@name="lidar"]/gz_frame_id:<urdf-string>:L0]: XML Element[gz_frame_id], child of element[sensor], not defined in SDF. Copying[gz_frame_id] as children of [sensor].
+[gazebo-2] [1;33mWarning [Utils.cc:132][0m [/sdf/model[@name="mmbot"]/link[@name="base_footprint"]/sensor[@name="rgbd_camera"]/gz_frame_id:<urdf-string>:L0]: XML Element[gz_frame_id], child of element[sensor], not defined in SDF. Copying[gz_frame_id] as children of [sensor].
+[robot_state_publisher-1] [INFO] [1797425299.554508872] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[robot_state_publisher-1] [INFO] [1797425299.742242421] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[ERROR] [gazebo-2]: process has died [pid 5377, exit code -15, cmd 'ruby /opt/ros/jazzy/opt/gz_tools_vendor/bin/gz sim -s -r --headless-rendering /mnt/c/Users/khush/Desktop/ROBOTICS_END_TERM/ros2_ws/install/mmbot_bringup/share/mmbot_bringup/worlds/mmbot_room.sdf --force-version 8'].
+[parameter_bridge-4] [INFO] [1797425299.556878807] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[parameter_bridge-4] [INFO] [1797425299.738902553] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[INFO] [parameter_bridge-4]: process has finished cleanly [pid 5379]
+[INFO] [robot_state_publisher-1]: process has finished cleanly [pid 5376]

@@ -1,0 +1,30 @@
+=== START_TIME ===
+Wed Dec 16 12:47:29 UTC 2026
+=== NODES ===
+/robot_state_publisher
+/ros_gz_bridge
+=== TOPICS ===
+/camera/camera_info
+/camera/depth/image_raw
+/camera/image_raw
+/clock
+/imu/data
+/joint_states
+/parameter_events
+/robot_description
+/rosout
+/scan
+/tf
+/tf_static
+=== SENSOR_RATE_AND_FRAME_CHECK ===
+/clock: count=5464, hz=455.31, meta=sim_sec=53
+/scan: count=58, hz=4.83, meta=frame_id=lidar_link, ranges=360
+/imu/data: count=277, hz=23.08, meta=frame_id=imu_link
+/camera/image_raw: count=45, hz=3.75, meta=frame_id=camera_optical_frame, 640x480, enc=rgb8
+/camera/depth/image_raw: count=50, hz=4.17, meta=frame_id=camera_optical_frame, 640x480, enc=32FC1
+/camera/camera_info: count=84, hz=7.00, meta=frame_id=camera_optical_frame, 640x480
+=== 60S_SOAK_CHECK ===
+ELAPSED_SEC=150
+ALIVE_AT_60S=true
+=== END_TIME ===
+Wed Dec 16 12:48:19 UTC 2026

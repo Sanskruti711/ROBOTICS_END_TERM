@@ -1,0 +1,47 @@
+"""Static validation tests for mmbot_bringup config and world files."""
+
+import os
+import xml.etree.ElementTree as ET
+
+from ament_index_python.packages import get_package_share_directory
+import yaml
+
+
+def test_world_sdf_valid():
+    """Verify mmbot_room.sdf parses cleanly and includes required models."""
+    pkg_share = get_package_share_directory('mmbot_bringup')
+    world_path = os.path.join(pkg_share, 'worlds', 'mmbot_room.sdf')
+    assert os.path.isfile(world_path)
+
+    root = ET.parse(world_path).getroot()
+    world = root.find('world')
+    assert world is not None
+    assert world.attrib['name'] == 'mmbot_room'
+
+    models = {m.attrib['name'] for m in world.findall('model')}
+    assert {'ground_plane', 'room_walls', 'pickup_table', 'target_box', 'drop_zone'}.issubset(
+        models
+    )
+
+
+def test_bridge_and_launch_yaml():
+    """Verify bridge YAML and gazebo launch YAML parse and declare required topics."""
+    pkg_share = get_package_share_directory('mmbot_bringup')
+    bridge_path = os.path.join(pkg_share, 'config', 'bridge', 'ros_gz_bridge.yaml')
+    launch_path = os.path.join(pkg_share, 'launch', 'gazebo.launch.yaml')
+
+    with open(bridge_path, 'r', encoding='utf-8') as f:
+        bridge_entries = yaml.safe_load(f)
+    ros_topics = {entry['ros_topic_name'] for entry in bridge_entries}
+    assert {
+        '/clock',
+        '/scan',
+        '/imu/data',
+        '/camera/image_raw',
+        '/camera/depth/image_raw',
+        '/camera/camera_info',
+    }.issubset(ros_topics)
+
+    with open(launch_path, 'r', encoding='utf-8') as f:
+        launch_data = yaml.safe_load(f)
+    assert 'launch' in launch_data
