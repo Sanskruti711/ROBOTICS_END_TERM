@@ -1,0 +1,18 @@
+%YAML 1.2
+---
+launch:
+  - arg:
+      name: output_frame
+      default: "base_link"
+      description: "Target frame for /detected_object PoseStamped"
+
+  - node:
+      pkg: mmbot_mission
+      exec: object_detector
+      name: object_detector
+      output: screen
+      param:
+        - name: use_sim_time
+          value: true
+        - name: output_frame
+          value: "$(var output_frame)"

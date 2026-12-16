@@ -1,0 +1,5 @@
+Detector active in 19.2s
+Approach_Pose_1_Start: mmbot=(-0.000,-0.000), det_base_link=(2.021,0.002,0.362), gt_base_link=(2.020,-0.000,0.360), err=0.27 cm
+Approach_Pose_2_Mid: mmbot=(0.659,-0.000), det_base_link=(1.361,0.001,0.362), gt_base_link=(1.361,-0.000,0.360), err=0.21 cm
+Approach_Pose_3_Offset_Yaw: mmbot=(1.083,0.110), det_base_link=(0.868,-0.377,0.362), gt_base_link=(0.866,-0.375,0.360), err=0.32 cm
+CP6_OBJECT_DETECTOR_3_POSES_PASSED

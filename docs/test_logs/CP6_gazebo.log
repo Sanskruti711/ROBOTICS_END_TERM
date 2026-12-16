@@ -1,0 +1,153 @@
+[INFO] [launch]: All log files can be found below /home/khushi/.ros/log/2026-12-16-14-27-20-720578-DESKTOP-OJG2N23-15647
+[INFO] [launch]: Default logging verbosity is set to INFO
+[INFO] [robot_state_publisher-1]: process started with pid [15685]
+[INFO] [gazebo-2]: process started with pid [15686]
+[INFO] [create-3]: process started with pid [15687]
+[INFO] [parameter_bridge-4]: process started with pid [15688]
+[INFO] [spawner-5]: process started with pid [15690]
+[INFO] [ekf_node-6]: process started with pid [15691]
+[create-3] [INFO] [1797431252.938563711] [spawn_mmbot]: Requesting list of world names.
+[ekf_node-6] [INFO] [1797431253.105542973] [ekf_filter_node]: Waiting for clock to start...
+[robot_state_publisher-1] [INFO] [1797431253.187817864] [robot_state_publisher]: Robot initialized
+[parameter_bridge-4] [INFO] [1797431254.352796462] [ros_gz_bridge]: Creating GZ->ROS Bridge: [/clock (gz.msgs.Clock) -> /clock (rosgraph_msgs/msg/Clock)] (Lazy 0)
+[parameter_bridge-4] [INFO] [1797431254.358255149] [ros_gz_bridge]: Creating GZ->ROS Bridge: [/scan (gz.msgs.LaserScan) -> /scan (sensor_msgs/msg/LaserScan)] (Lazy 0)
+[parameter_bridge-4] [INFO] [1797431254.373778270] [ros_gz_bridge]: Creating GZ->ROS Bridge: [/imu/data (gz.msgs.IMU) -> /imu/data (sensor_msgs/msg/Imu)] (Lazy 0)
+[parameter_bridge-4] [INFO] [1797431254.375918378] [ros_gz_bridge]: Creating GZ->ROS Bridge: [/camera/image (gz.msgs.Image) -> /camera/image_raw (sensor_msgs/msg/Image)] (Lazy 0)
+[parameter_bridge-4] [INFO] [1797431254.377223006] [ros_gz_bridge]: Creating GZ->ROS Bridge: [/camera/depth_image (gz.msgs.Image) -> /camera/depth/image_raw (sensor_msgs/msg/Image)] (Lazy 0)
+[parameter_bridge-4] [INFO] [1797431254.378249024] [ros_gz_bridge]: Creating GZ->ROS Bridge: [/camera/camera_info (gz.msgs.CameraInfo) -> /camera/camera_info (sensor_msgs/msg/CameraInfo)] (Lazy 0)
+[parameter_bridge-4] [INFO] [1797431254.380775323] [ros_gz_bridge]: Creating ROS->GZ Bridge: [/cmd_vel (geometry_msgs/msg/Twist) -> /cmd_vel (gz.msgs.Twist)] (Lazy 0)
+[parameter_bridge-4] [INFO] [1797431254.392717010] [ros_gz_bridge]: Creating GZ->ROS Bridge: [/odom (gz.msgs.Odometry) -> /odom (nav_msgs/msg/Odometry)] (Lazy 0)
+[create-3] [INFO] [1797431254.864936704] [spawn_mmbot]: Waiting messages on topic [robot_description].
+[create-3] [INFO] [1797431254.880921663] [spawn_mmbot]: Entity creation successful.
+[INFO] [create-3]: process has finished cleanly [pid 15687]
+[gazebo-2] [1;33mWarning [Utils.cc:132][0m [/sdf/model[@name="mmbot"]/link[@name="base_footprint"]/sensor[@name="imu_sensor"]/gz_frame_id:<urdf-string>:L0]: XML Element[gz_frame_id], child of element[sensor], not defined in SDF. Copying[gz_frame_id] as children of [sensor].
+[gazebo-2] [1;33mWarning [Utils.cc:132][0m [/sdf/model[@name="mmbot"]/link[@name="base_footprint"]/sensor[@name="lidar"]/gz_frame_id:<urdf-string>:L0]: XML Element[gz_frame_id], child of element[sensor], not defined in SDF. Copying[gz_frame_id] as children of [sensor].
+[gazebo-2] [1;33mWarning [Utils.cc:132][0m [/sdf/model[@name="mmbot"]/link[@name="base_footprint"]/sensor[@name="rgbd_camera"]/gz_frame_id:<urdf-string>:L0]: XML Element[gz_frame_id], child of element[sensor], not defined in SDF. Copying[gz_frame_id] as children of [sensor].
+[spawner-5] [INFO] [1797431255.904984977] [controllers_spawner]: waiting for service /controller_manager/list_controllers to become available...
+[gazebo-2] [INFO] [1797431256.033084706] [gz_ros_control]: Loading controller_manager
+[gazebo-2] [INFO] [1797431257.170819717] [controller_manager]: Using ROS clock for triggering controller manager cycles.
+[gazebo-2] [WARN] [1797431257.171199636] [controller_manager]: The resource manager is not yet initialized, will wait for the robot description to initialize it..
+[gazebo-2] [INFO] [1797431257.196427650] [controller_manager]: Subscribing to '/robot_description' topic for robot description.
+[gazebo-2] [WARN] [1797431257.196573204] [gz_ros_control]: Waiting RM to load and initialize hardware...
+[gazebo-2] [INFO] [1797431257.207250829] [controller_manager]: Received robot description from topic.
+[gazebo-2] [INFO] [1797431257.207347953] [controller_manager]: Enforcing command limits is disabled. Command limits from URDF will be ignored.
+[gazebo-2] [INFO] [1797431257.296988604] [gz_ros_control]: The position_proportional_gain has been set to: 0.1
+[gazebo-2] [INFO] [1797431257.297364748] [gz_ros_control]: Loading joint: front_left_wheel_joint
+[gazebo-2] [INFO] [1797431257.297403502] [gz_ros_control]: 	State:
+[gazebo-2] [INFO] [1797431257.297429180] [gz_ros_control]: 		 position
+[gazebo-2] [INFO] [1797431257.297469167] [gz_ros_control]: 		 velocity
+[gazebo-2] [INFO] [1797431257.297560641] [gz_ros_control]: 	Command:
+[gazebo-2] [INFO] [1797431257.297582157] [gz_ros_control]: Loading joint: front_right_wheel_joint
+[gazebo-2] [INFO] [1797431257.297586703] [gz_ros_control]: 	State:
+[gazebo-2] [INFO] [1797431257.297590408] [gz_ros_control]: 		 position
+[gazebo-2] [INFO] [1797431257.297594886] [gz_ros_control]: 		 velocity
+[gazebo-2] [INFO] [1797431257.297598217] [gz_ros_control]: 	Command:
+[gazebo-2] [INFO] [1797431257.297608600] [gz_ros_control]: Loading joint: rear_left_wheel_joint
+[gazebo-2] [INFO] [1797431257.297612488] [gz_ros_control]: 	State:
+[gazebo-2] [INFO] [1797431257.297615931] [gz_ros_control]: 		 position
+[gazebo-2] [INFO] [1797431257.297620596] [gz_ros_control]: 		 velocity
+[gazebo-2] [INFO] [1797431257.297624211] [gz_ros_control]: 	Command:
+[gazebo-2] [INFO] [1797431257.297631288] [gz_ros_control]: Loading joint: rear_right_wheel_joint
+[gazebo-2] [INFO] [1797431257.297634952] [gz_ros_control]: 	State:
+[gazebo-2] [INFO] [1797431257.297638369] [gz_ros_control]: 		 position
+[gazebo-2] [INFO] [1797431257.297641757] [gz_ros_control]: 		 velocity
+[gazebo-2] [INFO] [1797431257.297653292] [gz_ros_control]: 	Command:
+[gazebo-2] [INFO] [1797431257.297660244] [gz_ros_control]: Loading joint: arm_base_joint
+[gazebo-2] [INFO] [1797431257.297664315] [gz_ros_control]: 	State:
+[gazebo-2] [INFO] [1797431257.297667565] [gz_ros_control]: 		 position
+[gazebo-2] [INFO] [1797431257.297672175] [gz_ros_control]: 		 velocity
+[gazebo-2] [INFO] [1797431257.297675416] [gz_ros_control]: 	Command:
+[gazebo-2] [INFO] [1797431257.297678697] [gz_ros_control]: 		 position
+[gazebo-2] [INFO] [1797431257.297725137] [gz_ros_control]: Loading joint: shoulder_joint
+[gazebo-2] [INFO] [1797431257.297737758] [gz_ros_control]: 	State:
+[gazebo-2] [INFO] [1797431257.297744803] [gz_ros_control]: 		 position
+[gazebo-2] [INFO] [1797431257.297751084] [gz_ros_control]: 		 velocity
+[gazebo-2] [INFO] [1797431257.297757139] [gz_ros_control]: 	Command:
+[gazebo-2] [INFO] [1797431257.297762172] [gz_ros_control]: 		 position
+[gazebo-2] [INFO] [1797431257.297777092] [gz_ros_control]: Loading joint: elbow_joint
+[gazebo-2] [INFO] [1797431257.297783292] [gz_ros_control]: 	State:
+[gazebo-2] [INFO] [1797431257.297788433] [gz_ros_control]: 		 position
+[gazebo-2] [INFO] [1797431257.297792987] [gz_ros_control]: 		 velocity
+[gazebo-2] [INFO] [1797431257.297798585] [gz_ros_control]: 	Command:
+[gazebo-2] [INFO] [1797431257.297803178] [gz_ros_control]: 		 position
+[gazebo-2] [INFO] [1797431257.297816812] [gz_ros_control]: Loading joint: wrist_joint
+[gazebo-2] [INFO] [1797431257.297822909] [gz_ros_control]: 	State:
+[gazebo-2] [INFO] [1797431257.297827849] [gz_ros_control]: 		 position
+[gazebo-2] [INFO] [1797431257.297832913] [gz_ros_control]: 		 velocity
+[gazebo-2] [INFO] [1797431257.297838397] [gz_ros_control]: 	Command:
+[gazebo-2] [INFO] [1797431257.297843692] [gz_ros_control]: 		 position
+[gazebo-2] [INFO] [1797431257.297853858] [gz_ros_control]: Loading joint: left_finger_joint
+[gazebo-2] [INFO] [1797431257.297858296] [gz_ros_control]: 	State:
+[gazebo-2] [INFO] [1797431257.297861773] [gz_ros_control]: 		 position
+[gazebo-2] [INFO] [1797431257.297867485] [gz_ros_control]: 		 velocity
+[gazebo-2] [INFO] [1797431257.297871393] [gz_ros_control]: 	Command:
+[gazebo-2] [INFO] [1797431257.297874554] [gz_ros_control]: 		 position
+[gazebo-2] [INFO] [1797431257.297886485] [gz_ros_control]: Loading joint: right_finger_joint
+[gazebo-2] [INFO] [1797431257.297892594] [gz_ros_control]: 	State:
+[gazebo-2] [INFO] [1797431257.297939704] [gz_ros_control]: 		 position
+[gazebo-2] [INFO] [1797431257.297945484] [gz_ros_control]: 		 velocity
+[gazebo-2] [INFO] [1797431257.297952014] [gz_ros_control]: 	Command:
+[gazebo-2] [INFO] [1797431257.297955317] [gz_ros_control]: 		 position
+[gazebo-2] [INFO] [1797431257.298110224] [gz_ros_control]: Loading sensor: imu_sensor
+[gazebo-2] [INFO] [1797431257.298133404] [gz_ros_control]: 	State:
+[gazebo-2] [WARN] [1797431257.298161617] [gz_ros_control]: IMU sensor 'imu_sensor' not found in hardware_info, skipping.
+[gazebo-2] [INFO] [1797431257.300006417] [controller_manager]: Initialize hardware 'GazeboSystem' 
+[gazebo-2] [WARN] [1797431257.300314057] [controller_manager.hardware_component.system.GazeboSystem]: Executor is not available during hardware component initialization for 'GazeboSystem'. Skipping node creation!
+[gazebo-2] [INFO] [1797431257.300563224] [controller_manager]: Successful initialization of hardware 'GazeboSystem'
+[gazebo-2] [INFO] [1797431257.301652963] [controller_manager]: Activating component 'GazeboSystem'.
+[gazebo-2] [INFO] [1797431257.301752393] [resource_manager]: 'configure' hardware 'GazeboSystem' 
+[gazebo-2] [INFO] [1797431257.301767819] [gz_ros_control]: System Successfully configured!
+[gazebo-2] [INFO] [1797431257.301782757] [resource_manager]: Successful 'configure' of hardware 'GazeboSystem'
+[gazebo-2] [INFO] [1797431257.301851690] [resource_manager]: 'activate' hardware 'GazeboSystem' 
+[gazebo-2] [INFO] [1797431257.302199108] [resource_manager]: Successful 'activate' of hardware 'GazeboSystem'
+[gazebo-2] [WARN] [1797431257.302813169] [controller_manager]: Component 'GazeboSystem' does not have read or write statistics initialized, skipping registration.
+[gazebo-2] [INFO] [1797431257.303016301] [controller_manager]: Resource Manager has been successfully initialized. Starting Controller Manager services...
+[gazebo-2] [INFO] [1797431257.409768137] [controller_manager]: Loading controller : 'joint_state_broadcaster' of type 'joint_state_broadcaster/JointStateBroadcaster'
+[gazebo-2] [INFO] [1797431257.409914076] [controller_manager]: Loading controller 'joint_state_broadcaster'
+[gazebo-2] [INFO] [1797431257.493684828] [controller_manager]: Controller 'joint_state_broadcaster' node arguments: --ros-args --params-file /mnt/c/Users/khush/Desktop/ROBOTICS_END_TERM/ros2_ws/install/mmbot_bringup/share/mmbot_bringup/config/controllers/controllers.yaml -p use_sim_time:=true --param use_sim_time:=true 
+[spawner-5] [INFO] [1797431257.524616690] [controllers_spawner]: Loaded joint_state_broadcaster
+[gazebo-2] [INFO] [1797431257.526774996] [controller_manager]: Configuring controller: 'joint_state_broadcaster'
+[gazebo-2] [INFO] [1797431257.527321949] [joint_state_broadcaster]: 'joints' or 'interfaces' parameter is empty. All available state interfaces will be published
+[gazebo-2] [INFO] [1797431257.579408730] [controller_manager]: Activating controllers: [ joint_state_broadcaster ]
+[gazebo-2] [WARN] [1797431259.296003086] [gz_ros_control]:  Desired controller update period (0.01 s) is slower than the gazebo simulation period (0.001 s).
+[gazebo-2] [INFO] [1797431261.154612862] [controller_manager]: Successfully switched controllers!
+[spawner-5] [INFO] [1797431261.235674619] [controllers_spawner]: Configured and activated joint_state_broadcaster
+[gazebo-2] [INFO] [1797431261.274427165] [controller_manager]: Loading controller : 'arm_controller' of type 'joint_trajectory_controller/JointTrajectoryController'
+[gazebo-2] [INFO] [1797431261.274878841] [controller_manager]: Loading controller 'arm_controller'
+[gazebo-2] [INFO] [1797431261.391036275] [controller_manager]: Controller 'arm_controller' node arguments: --ros-args --params-file /mnt/c/Users/khush/Desktop/ROBOTICS_END_TERM/ros2_ws/install/mmbot_bringup/share/mmbot_bringup/config/controllers/controllers.yaml -p use_sim_time:=true --param use_sim_time:=true 
+[spawner-5] [INFO] [1797431262.076284719] [controllers_spawner]: Loaded arm_controller
+[gazebo-2] [INFO] [1797431262.079451976] [controller_manager]: Configuring controller: 'arm_controller'
+[gazebo-2] [INFO] [1797431262.080872010] [arm_controller]: No specific joint names are used for command interfaces. Using 'joints' parameter.
+[gazebo-2] [INFO] [1797431262.081580288] [arm_controller]: Command interfaces are [position] and state interfaces are [position velocity].
+[gazebo-2] [INFO] [1797431262.081711656] [arm_controller]: Using 'splines' interpolation method.
+[gazebo-2] [INFO] [1797431262.128294085] [arm_controller]: Action status changes will be monitored at 20.00 Hz.
+[gazebo-2] [INFO] [1797431262.229256335] [arm_controller]: Setting initial scaling factor to 1.000000
+[gazebo-2] [INFO] [1797431262.229350100] [arm_controller]: No scaling interface set. This controller will not read speed scaling from the hardware.
+[gazebo-2] [INFO] [1797431262.254912091] [controller_manager]: Activating controllers: [ arm_controller ]
+[gazebo-2] [INFO] [1797431262.263984510] [arm_controller]: action_execution_timeout is disabled (set to 0.0)
+[gazebo-2] [INFO] [1797431262.265265488] [controller_manager]: Successfully switched controllers!
+[spawner-5] [INFO] [1797431262.285604457] [controllers_spawner]: Configured and activated arm_controller
+[gazebo-2] [INFO] [1797431262.293319133] [controller_manager]: Loading controller : 'gripper_controller' of type 'joint_trajectory_controller/JointTrajectoryController'
+[gazebo-2] [INFO] [1797431262.293396367] [controller_manager]: Loading controller 'gripper_controller'
+[gazebo-2] [INFO] [1797431262.293752583] [controller_manager]: Controller 'gripper_controller' node arguments: --ros-args --params-file /mnt/c/Users/khush/Desktop/ROBOTICS_END_TERM/ros2_ws/install/mmbot_bringup/share/mmbot_bringup/config/controllers/controllers.yaml -p use_sim_time:=true --param use_sim_time:=true 
+[spawner-5] [INFO] [1797431262.524966434] [controllers_spawner]: Loaded gripper_controller
+[gazebo-2] [INFO] [1797431262.538889700] [controller_manager]: Configuring controller: 'gripper_controller'
+[gazebo-2] [INFO] [1797431262.539110696] [gripper_controller]: No specific joint names are used for command interfaces. Using 'joints' parameter.
+[gazebo-2] [INFO] [1797431262.539183674] [gripper_controller]: Command interfaces are [position] and state interfaces are [position velocity].
+[gazebo-2] [INFO] [1797431262.539201973] [gripper_controller]: Using 'splines' interpolation method.
+[gazebo-2] [INFO] [1797431262.553401964] [gripper_controller]: Action status changes will be monitored at 20.00 Hz.
+[gazebo-2] [INFO] [1797431262.565775685] [gripper_controller]: Setting initial scaling factor to 1.000000
+[gazebo-2] [INFO] [1797431262.565874590] [gripper_controller]: No scaling interface set. This controller will not read speed scaling from the hardware.
+[gazebo-2] [INFO] [1797431262.582967733] [controller_manager]: Activating controllers: [ gripper_controller ]
+[gazebo-2] [INFO] [1797431262.595529833] [controller_manager]: Successfully switched controllers!
+[spawner-5] [INFO] [1797431262.609888699] [controllers_spawner]: Configured and activated gripper_controller
+[INFO] [spawner-5]: process has finished cleanly [pid 15690]
+[parameter_bridge-4] [INFO] [1797431263.582703128] [ros_gz_bridge]: Passing message from ROS geometry_msgs/msg/Twist to Gazebo gz.msgs.Twist (showing msg only once per type)
+[parameter_bridge-4] [INFO] [1797431273.767028859] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[ERROR] [gazebo-2]: process has died [pid 15686, exit code -15, cmd 'ruby /opt/ros/jazzy/opt/gz_tools_vendor/bin/gz sim -s -r --headless-rendering /mnt/c/Users/khush/Desktop/ROBOTICS_END_TERM/ros2_ws/install/mmbot_bringup/share/mmbot_bringup/worlds/mmbot_room.sdf --force-version 8'].
+[robot_state_publisher-1] [INFO] [1797431273.767399225] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[ekf_node-6] [INFO] [1797431273.768255321] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[parameter_bridge-4] [INFO] [1797431273.869983013] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[ERROR] [ekf_node-6]: process has died [pid 15691, exit code -15, cmd '/opt/ros/jazzy/lib/robot_localization/ekf_node --ros-args -r __node:=ekf_filter_node -p use_sim_time:=True --params-file /mnt/c/Users/khush/Desktop/ROBOTICS_END_TERM/ros2_ws/install/mmbot_bringup/share/mmbot_bringup/config/ekf/ekf.yaml'].
+[ERROR] [robot_state_publisher-1]: process has died [pid 15685, exit code -15, cmd '/opt/ros/jazzy/lib/robot_state_publisher/robot_state_publisher --ros-args -r __node:=robot_state_publisher -p use_sim_time:=True --params-file /tmp/launch_params_8eky3_7z --params-file /tmp/launch_params_n8p9ls0n'].
+[INFO] [parameter_bridge-4]: process has finished cleanly [pid 15688]

@@ -1,0 +1,4 @@
+[INFO] [launch]: All log files can be found below /home/khushi/.ros/log/2026-12-16-14-27-20-662629-DESKTOP-OJG2N23-15648
+[INFO] [launch]: Default logging verbosity is set to INFO
+[INFO] [object_detector-1]: process started with pid [15669]
+[object_detector-1] [INFO] [1797431248.615088151] [object_detector]: ObjectDetector ready (output_frame=base_link)
