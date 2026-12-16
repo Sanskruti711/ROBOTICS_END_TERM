@@ -29,6 +29,7 @@ setup(
     entry_points={
         'console_scripts': [
             'object_detector = mmbot_mission.object_detector:main',
+            'pick_place = mmbot_mission.pick_place:main',
         ],
     },
 )

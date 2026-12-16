@@ -1,0 +1,11 @@
+%YAML 1.2
+---
+launch:
+  - node:
+      pkg: mmbot_mission
+      exec: pick_place
+      name: pick_place
+      output: screen
+      param:
+        - name: use_sim_time
+          value: true

@@ -1,0 +1,3 @@
+[INFO] [launch]: All log files can be found below /home/khushi/.ros/log/2026-12-16-15-30-46-932356-DESKTOP-OJG2N23-22784
+[INFO] [launch]: Default logging verbosity is set to INFO
+[ERROR] [launch]: Caught exception in launch (see debug for traceback): executed command failed. Command: xacro /mnt/c/Users/khush/Desktop/ROBOTICS_END_TERM/ros2_ws/install/mmbot_description/share/mmbot_description/description/mmbot.urdf.xacro

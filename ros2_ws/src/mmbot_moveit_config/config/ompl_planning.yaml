@@ -6,6 +6,7 @@ move_group:
     ompl:
       planning_plugins:
         - ompl_interface/OMPLPlanner
+      start_state_max_bounds_error: 0.01
       request_adapters:
         - default_planning_request_adapters/ResolveConstraintFrames
         - default_planning_request_adapters/ValidateWorkspaceBounds

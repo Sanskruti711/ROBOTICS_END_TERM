@@ -312,7 +312,7 @@
     <child link="left_finger_link"/>
     <origin xyz="0 0.014 0.02" rpy="0 0 0"/>
     <axis xyz="0 1 0"/>
-    <limit lower="0.0" upper="0.045" effort="20.0" velocity="0.5"/>
+    <limit lower="-0.005" upper="0.045" effort="80.0" velocity="0.5"/>
     <dynamics damping="0.1" friction="0.05"/>
   </joint>
 
@@ -338,7 +338,7 @@
     <child link="right_finger_link"/>
     <origin xyz="0 -0.014 0.02" rpy="0 0 0"/>
     <axis xyz="0 -1 0"/>
-    <limit lower="0.0" upper="0.045" effort="20.0" velocity="0.5"/>
+    <limit lower="-0.005" upper="0.045" effort="80.0" velocity="0.5"/>
     <dynamics damping="0.1" friction="0.05"/>
   </joint>
 
@@ -448,12 +448,12 @@
     <mu2>0.4</mu2>
   </gazebo>
   <gazebo reference="left_finger_link">
-    <mu1>1.5</mu1>
-    <mu2>1.5</mu2>
+    <mu1>5.0</mu1>
+    <mu2>5.0</mu2>
   </gazebo>
   <gazebo reference="right_finger_link">
-    <mu1>1.5</mu1>
-    <mu2>1.5</mu2>
+    <mu1>5.0</mu1>
+    <mu2>5.0</mu2>
   </gazebo>
 
   <!--Gazebo Sensors-->
@@ -538,6 +538,18 @@
       <plugin filename="gz_ros2_control-system"
               name="gz_ros2_control::GazeboSimROS2ControlPlugin">
         <parameters>$(arg controllers_yaml)</parameters>
+      </plugin>
+    </gazebo>
+
+    <gazebo>
+      <plugin filename="gz-sim-detachable-joint-system"
+              name="gz::sim::systems::DetachableJoint">
+        <parent_link>wrist_link</parent_link>
+        <child_model>target_box</child_model>
+        <child_link>link</child_link>
+        <attach_topic>/gripper/attach</attach_topic>
+        <detach_topic>/gripper/detach</detach_topic>
+        <suppress_child_warning>true</suppress_child_warning>
       </plugin>
     </gazebo>
 
