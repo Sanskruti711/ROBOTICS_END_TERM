@@ -1,0 +1,25 @@
+%YAML 1.2
+---
+launch:
+  - node:
+      pkg: robot_state_publisher
+      exec: robot_state_publisher
+      name: robot_state_publisher
+      output: screen
+      param:
+        - name: robot_description
+          type: str
+          value: "$(command 'xacro $(find-pkg-share mmbot_description)/description/mmbot.urdf.xacro')"
+
+  - node:
+      pkg: joint_state_publisher_gui
+      exec: joint_state_publisher_gui
+      name: joint_state_publisher_gui
+      output: screen
+
+  - node:
+      pkg: rviz2
+      exec: rviz2
+      name: rviz2
+      output: screen
+      args: "-d $(find-pkg-share mmbot_description)/config/rviz/display.rviz"

@@ -1,0 +1,14 @@
+[INFO] [launch]: All log files can be found below /home/khushi/.ros/log/2026-12-16-12-24-11-619735-DESKTOP-OJG2N23-3909
+[INFO] [launch]: Default logging verbosity is set to INFO
+[INFO] [robot_state_publisher-1]: process started with pid [3920]
+[INFO] [joint_state_publisher_gui-2]: process started with pid [3921]
+[INFO] [rviz2-3]: process started with pid [3922]
+[robot_state_publisher-1] [INFO] [1797423853.687209036] [robot_state_publisher]: Robot initialized
+[rviz2-3] [INFO] [1797423855.676207610] [rviz2]: Stereo is NOT SUPPORTED
+[rviz2-3] [INFO] [1797423855.676997716] [rviz2]: OpenGl version: 4.5 (GLSL 4.5)
+[rviz2-3] [INFO] [1797423855.829440259] [rviz2]: Stereo is NOT SUPPORTED
+[joint_state_publisher_gui-2] [INFO] [1797423857.334239629] [joint_state_publisher_gui]: Waiting for robot_description to be published on the robot_description topic...
+[joint_state_publisher_gui-2] [INFO] [1797423857.404465483] [joint_state_publisher_gui]: Centering
+[joint_state_publisher_gui-2] [INFO] [1797423857.879615966] [joint_state_publisher_gui]: Got description, configuring robot
+[joint_state_publisher_gui-2] [INFO] [1797423857.918820542] [joint_state_publisher_gui]: Centering
+Terminated

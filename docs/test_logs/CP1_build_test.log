@@ -1,0 +1,21 @@
+Starting >>> mmbot_description
+Finished <<< mmbot_description [12.3s]
+
+Summary: 1 package finished [13.5s]
+Starting >>> mmbot_description
+============================= test session starts ==============================
+platform linux -- Python 3.12.3, pytest-7.4.4, pluggy-1.4.0
+cachedir: /mnt/c/Users/khush/Desktop/ROBOTICS_END_TERM/ros2_ws/build/mmbot_description/.pytest_cache
+rootdir: /mnt/c/Users/khush/Desktop/ROBOTICS_END_TERM/ros2_ws/src/mmbot_description
+plugins: ament-lint-0.17.5, launch-testing-ros-0.26.13, launch-testing-3.4.13, ament-xmllint-0.17.5, ament-pep257-0.17.5, ament-copyright-0.17.5, ament-flake8-0.17.5, cov-4.1.0, colcon-core-0.21.3, typeguard-4.1.5
+collected 4 items
+
+test/test_linters.py ..                                                  [ 50%]
+test/test_urdf_xacro.py ..                                               [100%]
+
+- generated xml file: /mnt/c/Users/khush/Desktop/ROBOTICS_END_TERM/ros2_ws/build/mmbot_description/pytest.xml -
+============================== 4 passed in 1.85s ===============================
+Finished <<< mmbot_description [5.16s]
+
+Summary: 1 package finished [5.80s]
+Summary: 4 tests, 0 errors, 0 failures, 0 skipped

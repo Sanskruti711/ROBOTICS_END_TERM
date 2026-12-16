@@ -1,0 +1,118 @@
+=== NODES ===
+/joint_state_publisher_gui
+/robot_state_publisher
+/rviz2
+/transform_listener_impl_5c4ea53c1410
+=== TOPICS ===
+/joint_states
+/parameter_events
+/robot_description
+/rosout
+/tf
+/tf_static
+=== JOINT_STATES ===
+header:
+  stamp:
+    sec: 1797423880
+    nanosec: 487598474
+  frame_id: ''
+name:
+- front_left_wheel_joint
+- front_right_wheel_joint
+- rear_left_wheel_joint
+- rear_right_wheel_joint
+- arm_base_joint
+- shoulder_joint
+- elbow_joint
+- wrist_joint
+- left_finger_joint
+- right_finger_joint
+position:
+- 0.0
+- 0.0
+- 0.0
+- 0.0
+- 0.0
+- -0.00026180000000008974
+- 0.0
+- 0.0
+- 0.0
+- 0.0
+velocity: []
+effort: []
+---
+=== VIEW_FRAMES ===
+[INFO] [1797423883.720374046] [view_frames]: Listening to tf data for 5.0 seconds...
+[INFO] [1797423888.789321027] [view_frames]: Generating graph...
+[INFO] [1797423888.796753635] [view_frames]: Result:tf2_msgs.srv.FrameGraph_Response(frame_yaml="base_link: \n  parent: 'base_footprint'\n  broadcaster: 'default_authority'\n  rate: 10000.000\n  most_recent_transform: 0.000000\n  oldest_transform: 0.000000\n  buffer_length: 0.000\ncamera_link: \n  parent: 'mast_link'\n  broadcaster: 'default_authority'\n  rate: 10000.000\n  most_recent_transform: 0.000000\n  oldest_transform: 0.000000\n  buffer_length: 0.000\nmast_link: \n  parent: 'base_link'\n  broadcaster: 'default_authority'\n  rate: 10000.000\n  most_recent_transform: 0.000000\n  oldest_transform: 0.000000\n  buffer_length: 0.000\ncamera_optical_frame: \n  parent: 'camera_link'\n  broadcaster: 'default_authority'\n  rate: 10000.000\n  most_recent_transform: 0.000000\n  oldest_transform: 0.000000\n  buffer_length: 0.000\ngrasp_frame: \n  parent: 'gripper_base_link'\n  broadcaster: 'default_authority'\n  rate: 10000.000\n  most_recent_transform: 0.000000\n  oldest_transform: 0.000000\n  buffer_length: 0.000\ngripper_base_link: \n  parent: 'wrist_link'\n  broadcaster: 'default_authority'\n  rate: 10000.000\n  most_recent_transform: 0.000000\n  oldest_transform: 0.000000\n  buffer_length: 0.000\nwrist_link: \n  parent: 'forearm_link'\n  broadcaster: 'default_authority'\n  rate: 10.200\n  most_recent_transform: 1797423888.787739\n  oldest_transform: 1797423883.787621\n  buffer_length: 5.000\nimu_link: \n  parent: 'base_link'\n  broadcaster: 'default_authority'\n  rate: 10000.000\n  most_recent_transform: 0.000000\n  oldest_transform: 0.000000\n  buffer_length: 0.000\nlidar_link: \n  parent: 'base_link'\n  broadcaster: 'default_authority'\n  rate: 10000.000\n  most_recent_transform: 0.000000\n  oldest_transform: 0.000000\n  buffer_length: 0.000\narm_base_link: \n  parent: 'mast_link'\n  broadcaster: 'default_authority'\n  rate: 10.200\n  most_recent_transform: 1797423888.787739\n  oldest_transform: 1797423883.787621\n  buffer_length: 5.000\nforearm_link: \n  parent: 'upper_arm_link'\n  broadcaster: 'default_authority'\n  rate: 10.200\n  most_recent_transform: 1797423888.787739\n  oldest_transform: 1797423883.787621\n  buffer_length: 5.000\nupper_arm_link: \n  parent: 'arm_base_link'\n  broadcaster: 'default_authority'\n  rate: 10.200\n  most_recent_transform: 1797423888.787739\n  oldest_transform: 1797423883.787621\n  buffer_length: 5.000\nfront_left_wheel_link: \n  parent: 'base_link'\n  broadcaster: 'default_authority'\n  rate: 10.200\n  most_recent_transform: 1797423888.787739\n  oldest_transform: 1797423883.787621\n  buffer_length: 5.000\nfront_right_wheel_link: \n  parent: 'base_link'\n  broadcaster: 'default_authority'\n  rate: 10.200\n  most_recent_transform: 1797423888.787739\n  oldest_transform: 1797423883.787621\n  buffer_length: 5.000\nleft_finger_link: \n  parent: 'gripper_base_link'\n  broadcaster: 'default_authority'\n  rate: 10.200\n  most_recent_transform: 1797423888.787739\n  oldest_transform: 1797423883.787621\n  buffer_length: 5.000\nrear_left_wheel_link: \n  parent: 'base_link'\n  broadcaster: 'default_authority'\n  rate: 10.200\n  most_recent_transform: 1797423888.787739\n  oldest_transform: 1797423883.787621\n  buffer_length: 5.000\nrear_right_wheel_link: \n  parent: 'base_link'\n  broadcaster: 'default_authority'\n  rate: 10.200\n  most_recent_transform: 1797423888.787739\n  oldest_transform: 1797423883.787621\n  buffer_length: 5.000\nright_finger_link: \n  parent: 'gripper_base_link'\n  broadcaster: 'default_authority'\n  rate: 10.200\n  most_recent_transform: 1797423888.787739\n  oldest_transform: 1797423883.787621\n  buffer_length: 5.000\n")
+[INFO] [1797423888.819482986] [view_frames]: Exporting graph in /mnt/c/Users/khush/Desktop/ROBOTICS_END_TERM/docs/test_logs/CP1_frames.pdf file...
+=== TF_ECHO_ZERO ===
+[INFO] [1797423890.499598632] [tf2_echo]: Waiting for transform base_footprint ->  grasp_frame: Invalid frame ID "base_footprint" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1797423892.441604954] [tf2_echo]: Waiting for transform base_footprint ->  grasp_frame: Invalid frame ID "base_footprint" passed to canTransform argument target_frame - frame does not exist
+At time 1797423893.387620801
+- Translation: [-0.040, 0.000, 1.290]
+- Rotation: in Quaternion (xyzw) [0.000, -0.000, 0.000, 1.000]
+- Rotation: in RPY (radian) [0.000, -0.000, 0.000]
+- Rotation: in RPY (degree) [0.000, -0.015, 0.000]
+- Matrix:
+  1.000 -0.000 -0.000 -0.040
+  0.000  1.000 -0.000  0.000
+  0.000  0.000  1.000  1.290
+  0.000  0.000  0.000  1.000
+[INFO] [1797423894.291252456] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+=== TF_ECHO_MOVED_GRASP ===
+[INFO] [1797423905.261586703] [tf2_echo]: Waiting for transform base_footprint ->  grasp_frame: Invalid frame ID "base_footprint" passed to canTransform argument target_frame - frame does not exist
+At time 1797423906.71786640
+- Translation: [0.450, 0.000, 0.480]
+- Rotation: in Quaternion (xyzw) [0.000, 0.707, 0.000, 0.707]
+- Rotation: in RPY (radian) [3.142, 1.571, 3.142]
+- Rotation: in RPY (degree) [180.000, 89.988, 180.000]
+- Matrix:
+ -0.000  0.000  1.000  0.450
+  0.000  1.000  0.000  0.000
+ -1.000  0.000 -0.000  0.480
+  0.000  0.000  0.000  1.000
+At time 1797423907.75473024
+- Translation: [0.450, 0.000, 0.480]
+- Rotation: in Quaternion (xyzw) [0.000, 0.707, 0.000, 0.707]
+- Rotation: in RPY (radian) [3.142, 1.571, 3.142]
+- Rotation: in RPY (degree) [180.000, 89.988, 180.000]
+- Matrix:
+ -0.000  0.000  1.000  0.450
+  0.000  1.000  0.000  0.000
+ -1.000  0.000 -0.000  0.480
+  0.000  0.000  0.000  1.000
+[INFO] [1797423908.140402208] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+=== TF_ECHO_MOVED_FINGERS ===
+[INFO] [1797423909.227340183] [tf2_echo]: Waiting for transform gripper_base_link ->  left_finger_link: Invalid frame ID "gripper_base_link" passed to canTransform argument target_frame - frame does not exist
+At time 1797423910.89823973
+- Translation: [0.000, 0.054, 0.020]
+- Rotation: in Quaternion (xyzw) [0.000, 0.000, 0.000, 1.000]
+- Rotation: in RPY (radian) [0.000, -0.000, 0.000]
+- Rotation: in RPY (degree) [0.000, -0.000, 0.000]
+- Matrix:
+  1.000  0.000  0.000  0.000
+  0.000  1.000  0.000  0.054
+  0.000  0.000  1.000  0.020
+  0.000  0.000  0.000  1.000
+At time 1797423911.94801468
+- Translation: [0.000, 0.054, 0.020]
+- Rotation: in Quaternion (xyzw) [0.000, 0.000, 0.000, 1.000]
+- Rotation: in RPY (radian) [0.000, -0.000, 0.000]
+- Rotation: in RPY (degree) [0.000, -0.000, 0.000]
+- Matrix:
+  1.000  0.000  0.000  0.000
+  0.000  1.000  0.000  0.054
+  0.000  0.000  1.000  0.020
+  0.000  0.000  0.000  1.000
+At time 1797423912.99049795
+- Translation: [0.000, 0.054, 0.020]
+- Rotation: in Quaternion (xyzw) [0.000, 0.000, 0.000, 1.000]
+- Rotation: in RPY (radian) [0.000, -0.000, 0.000]
+- Rotation: in RPY (degree) [0.000, -0.000, 0.000]
+- Matrix:
+  1.000  0.000  0.000  0.000
+  0.000  1.000  0.000  0.054
+  0.000  0.000  1.000  0.020
+  0.000  0.000  0.000  1.000
+[INFO] [1797423912.156419219] [rclcpp]: signal_handler(SIGINT/SIGTERM)
