@@ -1,0 +1,21 @@
+%YAML 1.2
+---
+launch:
+  - set_parameter:
+      name: use_sim_time
+      value: "true"
+
+  - include:
+      file: "$(find-pkg-share mmbot_mission)/launch/object_detector.launch.yaml"
+
+  - include:
+      file: "$(find-pkg-share mmbot_mission)/launch/pick_place.launch.yaml"
+
+  - node:
+      pkg: mmbot_mission
+      exec: mission_manager
+      name: mission_manager
+      output: screen
+      param:
+        - name: use_sim_time
+          value: true
