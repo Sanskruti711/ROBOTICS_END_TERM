@@ -1,0 +1,22 @@
+Distributor ID:	Ubuntu
+Description:	Ubuntu 24.04.5 LTS
+Release:	24.04
+Codename:	noble
+Gazebo Sim, version 8.15.0
+Copyright (C) 2018 Open Source Robotics Foundation.
+Released under the Apache 2.0 License.
+
+cv_bridge
+gz_ros2_control
+joint_state_publisher_gui
+moveit
+moveit_ros_move_group
+nav2_bringup
+robot_localization
+ros2_control
+ros2_controllers
+ros_gz_bridge
+ros_gz_sim
+rviz2
+slam_toolbox
+xacro
