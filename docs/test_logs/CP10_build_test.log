@@ -1,0 +1,91 @@
+Starting >>> mmbot_description
+Starting >>> mmbot_mission
+Finished <<< mmbot_description [12.2s]
+Starting >>> mmbot_moveit_config
+Finished <<< mmbot_mission [13.3s]
+Finished <<< mmbot_moveit_config [13.8s]
+Starting >>> mmbot_bringup
+Finished <<< mmbot_bringup [21.5s]
+
+Summary: 4 packages finished [48.8s]
+Starting >>> mmbot_description
+Starting >>> mmbot_mission
+============================= test session starts ==============================
+platform linux -- Python 3.12.3, pytest-7.4.4, pluggy-1.4.0
+cachedir: /mnt/c/Users/khush/Desktop/ROBOTICS_END_TERM/ros2_ws/build/mmbot_description/.pytest_cache
+rootdir: /mnt/c/Users/khush/Desktop/ROBOTICS_END_TERM/ros2_ws/src/mmbot_description
+plugins: ament-lint-0.17.5, launch-testing-ros-0.26.13, launch-testing-3.4.13, ament-xmllint-0.17.5, ament-pep257-0.17.5, ament-copyright-0.17.5, ament-flake8-0.17.5, cov-4.1.0, colcon-core-0.21.3, typeguard-4.1.5
+collected 4 items
+
+test/test_linters.py ..                                                  [ 50%]
+test/test_urdf_xacro.py ..                                               [100%]
+
+- generated xml file: /mnt/c/Users/khush/Desktop/ROBOTICS_END_TERM/ros2_ws/build/mmbot_description/pytest.xml -
+============================== 4 passed in 8.88s ===============================
+Finished <<< mmbot_description [12.6s]
+Starting >>> mmbot_moveit_config
+============================= test session starts ==============================
+platform linux -- Python 3.12.3, pytest-7.4.4, pluggy-1.4.0
+cachedir: /mnt/c/Users/khush/Desktop/ROBOTICS_END_TERM/ros2_ws/build/mmbot_mission/.pytest_cache
+rootdir: /mnt/c/Users/khush/Desktop/ROBOTICS_END_TERM/ros2_ws/src/mmbot_mission
+plugins: ament-lint-0.17.5, launch-testing-ros-0.26.13, launch-testing-3.4.13, ament-xmllint-0.17.5, ament-pep257-0.17.5, ament-copyright-0.17.5, ament-flake8-0.17.5, cov-4.1.0, colcon-core-0.21.3, typeguard-4.1.5
+collected 9 items
+
+test/test_linters.py ..                                                  [ 22%]
+test/test_mission_manager.py ...                                         [ 55%]
+test/test_object_detector.py ..                                          [ 77%]
+
+=============================== warnings summary ===============================
+test/test_linters.py::test_flake8
+test/test_linters.py::test_flake8
+test/test_linters.py::test_flake8
+test/test_linters.py::test_flake8
+  Warning: This process (pid=23714) is multi-threaded, use of fork() may lead to deadlocks in the child.
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+test/test_pick_place.py ..                                               [100%]
+- generated xml file: /mnt/c/Users/khush/Desktop/ROBOTICS_END_TERM/ros2_ws/build/mmbot_mission/pytest.xml -
+======================== 9 passed, 4 warnings in 13.14s ========================
+--- stderr: mmbot_mission
+
+=============================== warnings summary ===============================
+test/test_linters.py::test_flake8
+test/test_linters.py::test_flake8
+test/test_linters.py::test_flake8
+test/test_linters.py::test_flake8
+  Warning: This process (pid=23714) is multi-threaded, use of fork() may lead to deadlocks in the child.
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+---
+Finished <<< mmbot_mission [21.1s]
+============================= test session starts ==============================
+platform linux -- Python 3.12.3, pytest-7.4.4, pluggy-1.4.0
+cachedir: /mnt/c/Users/khush/Desktop/ROBOTICS_END_TERM/ros2_ws/build/mmbot_moveit_config/.pytest_cache
+rootdir: /mnt/c/Users/khush/Desktop/ROBOTICS_END_TERM/ros2_ws/src/mmbot_moveit_config
+plugins: ament-lint-0.17.5, launch-testing-ros-0.26.13, launch-testing-3.4.13, ament-xmllint-0.17.5, ament-pep257-0.17.5, ament-copyright-0.17.5, ament-flake8-0.17.5, cov-4.1.0, colcon-core-0.21.3, typeguard-4.1.5
+collected 4 items
+
+test/test_linters.py ..                                                  [ 50%]
+test/test_moveit_config.py ..                                            [100%]
+
+- generated xml file: /mnt/c/Users/khush/Desktop/ROBOTICS_END_TERM/ros2_ws/build/mmbot_moveit_config/pytest.xml -
+============================== 4 passed in 1.59s ===============================
+Finished <<< mmbot_moveit_config [12.1s]
+Starting >>> mmbot_bringup
+============================= test session starts ==============================
+platform linux -- Python 3.12.3, pytest-7.4.4, pluggy-1.4.0
+cachedir: /mnt/c/Users/khush/Desktop/ROBOTICS_END_TERM/ros2_ws/build/mmbot_bringup/.pytest_cache
+rootdir: /mnt/c/Users/khush/Desktop/ROBOTICS_END_TERM/ros2_ws/src/mmbot_bringup
+plugins: ament-lint-0.17.5, launch-testing-ros-0.26.13, launch-testing-3.4.13, ament-xmllint-0.17.5, ament-pep257-0.17.5, ament-copyright-0.17.5, ament-flake8-0.17.5, cov-4.1.0, colcon-core-0.21.3, typeguard-4.1.5
+collected 4 items
+
+test/test_bringup_files.py ..                                            [ 50%]
+test/test_linters.py ..                                                  [100%]
+
+- generated xml file: /mnt/c/Users/khush/Desktop/ROBOTICS_END_TERM/ros2_ws/build/mmbot_bringup/pytest.xml -
+============================== 4 passed in 1.70s ===============================
+Finished <<< mmbot_bringup [7.39s]
+
+Summary: 4 packages finished [33.2s]
+  1 package had stderr output: mmbot_mission
+Summary: 21 tests, 0 errors, 0 failures, 0 skipped

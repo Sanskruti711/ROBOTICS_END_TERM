@@ -90,5 +90,10 @@ def test_bridge_and_launch_yaml():
     with open(nav2_launch_path, 'r', encoding='utf-8') as f:
         assert 'launch' in yaml.safe_load(f)
 
+    full_demo_path = os.path.join(pkg_share, 'launch', 'full_demo.launch.yaml')
+    assert os.path.isfile(full_demo_path)
+    with open(full_demo_path, 'r', encoding='utf-8') as f:
+        assert 'launch' in yaml.safe_load(f)
+
     assert os.path.isfile(os.path.join(pkg_share, 'maps', 'mmbot_room.yaml'))
     assert os.path.isfile(os.path.join(pkg_share, 'maps', 'mmbot_room.pgm'))

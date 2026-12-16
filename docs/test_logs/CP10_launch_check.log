@@ -1,0 +1,33 @@
+Arguments (pass arguments as '<name>:=<value>'):
+
+    'gz_args':
+        Arguments passed to gz sim
+        (default: '-r ' + FindPackageShare(pkg='mmbot_bringup') + '/worlds/mmbot_room.sdf')
+
+    'gz_version':
+        Gazebo Sim's major version
+        (default: '8')
+
+    'ign_args':
+        Deprecated: Arguments to be passed to Gazebo Sim
+        (default: '')
+
+    'ign_version':
+        Deprecated: Gazebo Sim's major version
+        (default: '')
+
+    'debugger':
+        Run in Debugger
+        (default: 'false')
+
+    'debug_env':
+        Debug environment variables
+        (default: 'false')
+
+    'on_exit_shutdown':
+        Shutdown on gz-sim exit
+        (default: 'false')
+
+    'output_frame':
+        Target frame for /detected_object PoseStamped
+        (default: 'base_link')
